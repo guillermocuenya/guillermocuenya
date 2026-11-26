@@ -22,6 +22,7 @@ I build software and the automation that lets teams ship it with confidence — 
 ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 ![Appium](https://img.shields.io/badge/Appium-662CAB?style=flat-square&logo=appium&logoColor=white)
 ![WebdriverIO](https://img.shields.io/badge/WebdriverIO-EA5906?style=flat-square&logo=webdriverio&logoColor=white)
+![axe-core](https://img.shields.io/badge/a11y-axe--core-663399?style=flat-square)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 ![Cucumber/Behave](https://img.shields.io/badge/BDD-Behave%20%7C%20Serenity-23D96C?style=flat-square&logo=cucumber&logoColor=white)
 
@@ -57,7 +58,11 @@ I build software and the automation that lets teams ship it with confidence — 
 
 ### 🚀 Featured projects
 
-⭐ **[Playwright SDET Framework](https://github.com/guillermocuenya/playwright-sdet-framework)** — production-style automation in Playwright + TypeScript: API, JSON-Schema contract, E2E and WCAG accessibility tests, risk-based strategy, hand-calculated pricing oracle, BOLA/IDOR checks and a gated CI pipeline (typecheck → smoke → regression → published report).
+**QA Automation frameworks** (both green in CI)
+| Project | What it is | Stack |
+|---|---|---|
+| ⭐ [**Playwright SDET Framework**](https://github.com/guillermocuenya/playwright-sdet-framework) | API, JSON-Schema contract, E2E and WCAG accessibility tests; risk-based strategy, hand-calculated pricing oracle, BOLA/IDOR checks, gated CI | Playwright · TypeScript · GitHub Actions |
+| 📱 [**Appium Mobile Framework**](https://github.com/guillermocuenya/appium-mobile-framework) | Native Android E2E on a real emulator in CI: full purchase flow, cart totals, sorting vs. oracle; found and root-caused 2 crash bugs (quarantined with repro) | Appium 3 · WebdriverIO · TypeScript |
 
 **In production**
 | Product | What it is | Stack |
