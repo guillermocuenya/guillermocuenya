@@ -57,8 +57,23 @@ I build software and the automation that lets teams ship it with confidence — 
 
 ### 🚀 Featured projects
 
+⭐ **[Playwright SDET Framework](https://github.com/guillermocuenya/playwright-sdet-framework)** — production-style automation in Playwright + TypeScript: API, JSON-Schema contract, E2E and WCAG accessibility tests, risk-based strategy, hand-calculated pricing oracle, BOLA/IDOR checks and a gated CI pipeline (typecheck → smoke → regression → published report).
+
+**In production**
+| Product | What it is | Stack |
+|---|---|---|
+| [**WaveAcademy**](https://wave-academy.digital/) | Online academy: 64 interactive courses, 9 certificate tracks with QR verification, in-browser Python, ES/EN/PT | Python · Flask · pytest · Railway |
+| [**Ayrton Neumáticos**](https://ayrton-r4.netlify.app/) | E-commerce with WhatsApp checkout and a two-role self-managed admin panel (HMAC tokens, scrypt, lockout, versioned backups) | Serverless · Netlify Functions |
+
+**Engineering projects**
 | Project | What it is | Stack |
 |---|---|---|
+| [**Libro de Obra Digital**](https://github.com/guillermocuenya/libro-de-obra-arquitectura) | Offline-first PWA that digitizes the construction-site logbook: 1,283 inspection items, Gantt, budgets, certificates | PWA · IndexedDB · JS |
+| [**Kubernetes Monitoring Stack**](https://github.com/guillermocuenya/PIN-Diplo-DevOps) | DevOps capstone: automated Minikube + NGINX + Prometheus/Grafana via Helm | K8s · Helm · Bash |
+| [**Resource Booking System**](https://github.com/guillermocuenya/gabinete-normal) | Role-based booking system with conflict control that replaced a Google Form | Node · Serverless · REST |
+| [**NetOps Academy**](https://github.com/guillermocuenya/NetOps-Academy2026) | Networking / CCNA / NOC / security training with IOS & Linux simulators | JS · Pyodide |
+
+---|---|---|
 | [**Libro de Obra Digital**](https://github.com/guillermocuenya/libro-de-obra-arquitectura) | Offline-first PWA that digitizes the construction-site logbook: 1,283 inspection items, Gantt, budgets, certificates | PWA · IndexedDB · JS |
 | [**NetOps Academy**](https://github.com/guillermocuenya/NetOps-Academy2026) | Networking / CCNA / NOC / security training with IOS & Linux simulators and in-browser Python labs | JS · Pyodide |
 | [**Kubernetes Monitoring Stack**](https://github.com/guillermocuenya/PIN-Diplo-DevOps) | DevOps capstone: automated Minikube + NGINX + Prometheus/Grafana via Helm | K8s · Helm · Bash |
