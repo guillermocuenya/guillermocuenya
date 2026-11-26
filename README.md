@@ -1,14 +1,14 @@
 # Hi, I'm Guillermo 👋
 
-### Senior QA Automation Engineer / SDET · Telecommunications Engineer
+### Software Engineer · Senior QA Automation Engineer / SDET · Telecommunications Engineer
 
-I build test automation that lets teams ship with confidence — API and regression suites in CI/CD, risk-based test strategies and AI-augmented workflows — with an end-to-end view **from the API down to the network**.
+I build software and the automation that lets teams ship it with confidence — web apps, APIs and serverless backends, plus API and regression suites in CI/CD, risk-based test strategies and AI-augmented workflows — with an end-to-end view **from the API down to the network**.
 
 - 🏢 **8+ years in IT**: NOC → QA Automation → Software Engineering at **Mercado Libre** (4.5 yrs), projects for **Wind River** (Canada) and Argentina's space agency **CONAE**
 - 🧪 Currently: Software Engineer & QA Automation at **WaveBit** — Playwright + TypeScript, Appium, AI-generated tests and agentic workflows
 - 🎓 Program Coordinator & Lecturer (Operating Systems) — Software Development degree, Universidad de Mendoza
 - 📄 Co-author, *ML for symbol detection in 16QAM systems* — CACIC 2024
-- 🌎 Río Cuarto, Argentina (UTC-3) · English B2 · **Open to remote & hybrid roles**
+- 🌎 Río Cuarto, Argentina (UTC-3) · English B2 · **Open to remote & hybrid Software Engineer and QA Automation / SDET roles**
 
 🌐 **Portfolio:** [guillermocuenya.github.io](https://guillermocuenya.github.io) · 💼 **LinkedIn:** [guillermoadriancuenya](https://www.linkedin.com/in/guillermoadriancuenya/)
 
